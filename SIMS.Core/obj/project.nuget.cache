@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "zKEaTJgm/IU=",
+  "success": true,
+  "projectFilePath": "D:\\BTEC\\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\\SIMS_Project\\SIMS.Core\\SIMS.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

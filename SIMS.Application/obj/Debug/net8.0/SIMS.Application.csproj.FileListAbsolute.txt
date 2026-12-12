@@ -1,0 +1,30 @@
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.deps.json
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.dll
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.pdb
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Core.dll
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Core.pdb
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.csproj.AssemblyReference.cache
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.AssemblyInfoInputs.cache
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.AssemblyInfo.cs
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.csproj.CoreCompileInputs.cache
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.App.769717F6.Up2Date
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.dll
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\refint\SIMS.Application.dll
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.pdb
+E:\BTEC\tr.anh\code\SIMS_Project\SIMS.Application\obj\Debug\net8.0\ref\SIMS.Application.dll
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.deps.json
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.dll
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Application.pdb
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Core.dll
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\bin\Debug\net8.0\SIMS.Core.pdb
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.csproj.AssemblyReference.cache
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.AssemblyInfoInputs.cache
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.AssemblyInfo.cs
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.csproj.CoreCompileInputs.cache
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.App.769717F6.Up2Date
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.dll
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\refint\SIMS.Application.dll
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\SIMS.Application.pdb
+D:\BTEC\4902 Applied Programming and Design Principles (Nguyên tắc thiết kế và lập trình ứng dụng)\SIMS_Project\SIMS.Application\obj\Debug\net8.0\ref\SIMS.Application.dll
